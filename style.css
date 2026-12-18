@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fef08a;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  background-color: #ef4444;
+  color: #ffffff;
+  padding: 16px 24px;
+  border-bottom: 3px solid #111827;
+}
+
+.topbar-titulo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 210px;
+  background-color: #ffffff;
+  border-right: 3px solid #111827;
+  padding: 16px;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #111827;
+  background-color: #f3f4f6;
+  border: 2px solid #111827;
+  box-shadow: 3px 3px 0 #111827;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+.sidebar a:hover,
+.sidebar a.ativo {
+  background-color: #38bdf8;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 3px solid #111827;
+  box-shadow: 5px 5px 0 #111827;
+  padding: 20px;
+  max-width: 700px;
+}
+
+.card h1 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+}
+
+.footer {
+  background-color: #111827;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.9rem;
+}
